@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bisaya-English Interactive Flashcards</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <header>
+
+        <div class="header-container">
+            <img src="learn.png" alt="Logo Website">
+            <h1> <a href="index.html">Bisaya-English Interactive Flashcards </a> </h1>
+
+            <nav class="nav">
+                <a href="index.html">Home</a>
+                <a href="#About">About</a>
+                <a href="#Contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="game-container">
+
+        <h2 id="questionNumber">Question 1 of 10</h2>
+
+        <h2 id="word"></h2>
+
+        <p id="definition" class="definition"></p>
+
+        <input type="text" id="answer" placeholder="Type your answer">
+
+        <br><br>
+
+
+
+        <p id="result"></p>
+
+        <div class="game-buttons">
+
+            <button onclick="previousQuestion()">
+                Back
+            </button>
+
+            <button onclick="nextQuestion()">
+                Next
+            </button>
+
+            <button onclick="submitGame()">
+                Submit Game
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="game.js"></script>
+</body>
+
+</html>
